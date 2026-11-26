@@ -1,0 +1,657 @@
+{
+  "expected": [
+    {
+      "hash": "964821542320e34733ce51fac41e8ea0570a9d88e0dd51d04fb12830c716aa2d",
+      "result": {
+        "kind": "ok",
+        "value": null
+      }
+    },
+    {
+      "hash": "284a236b9726b33abd5ded9cee02ec9997f37666646667eaac5af2aa9d90de6c",
+      "result": {
+        "kind": "ok",
+        "value": null
+      }
+    },
+    {
+      "hash": "ad0468164b08f0ba4189d3ed930b738c140b44fe89e03f9b0618b5041b8df2c5",
+      "result": {
+        "kind": "ok",
+        "value": null
+      }
+    },
+    {
+      "hash": "0e44a89aa47e952bdae1e91de05e23659825e0c84f0c987beeb4cca1ab962680",
+      "result": {
+        "kind": "ok",
+        "value": null
+      }
+    },
+    {
+      "hash": "710fb3f8b790f8f8cc69c2bdfb6c1b0faf0e8be3fc7a0cce0ff6f23315789f4d",
+      "result": {
+        "kind": "ok",
+        "value": null
+      }
+    },
+    {
+      "hash": "194d0e2561cfc1d1183ea39a669630038c99ff4082f0c3e180f6868e53418a47",
+      "result": {
+        "kind": "ok",
+        "value": null
+      }
+    },
+    {
+      "hash": "9503a884960ce482f88a539d2b6cbed4e33fc5ae672e1c893a32b079bf321cd1",
+      "result": {
+        "kind": "ok",
+        "value": null
+      }
+    },
+    {
+      "hash": "e8421cf4f724615b323681514555abd54f474ab07d05066b29fd44f1a51501c8",
+      "result": {
+        "kind": "ok",
+        "value": null
+      }
+    },
+    {
+      "hash": "886943aa01bc219978c8db3d68832fe83eeada5313c2cec9a3a42989ef2f0e27",
+      "result": {
+        "kind": "ok",
+        "value": null
+      }
+    },
+    {
+      "hash": "2e54acdbc0b575d380fd79bebb21e833c53feb86706886f94bbb5e7fc46cc007",
+      "result": {
+        "kind": "ok",
+        "value": null
+      }
+    },
+    {
+      "hash": "cadbfdd0102527f670df988b05f21dfd1d1845b7014392912e45521718f2313c",
+      "result": {
+        "kind": "ok",
+        "value": null
+      }
+    },
+    {
+      "hash": "103fa0da011764fe10d8c68666b84ddff9357eed697750d31b978a07db4ea8c6",
+      "result": {
+        "kind": "ok",
+        "value": null
+      }
+    },
+    {
+      "hash": "afbb6bc6381f5a4335e936c20ce5d7c7ace27df816b463d61a30dd489397a4f4",
+      "result": {
+        "kind": "ok",
+        "value": null
+      }
+    },
+    {
+      "hash": "5f507bc2d3a0d1fdc846a9fee91814f004744022116461b2acac861eb2a3cb32",
+      "result": {
+        "kind": "ok",
+        "value": null
+      }
+    },
+    {
+      "hash": "5f507bc2d3a0d1fdc846a9fee91814f004744022116461b2acac861eb2a3cb32",
+      "result": {
+        "kind": "ok",
+        "value": null
+      }
+    },
+    {
+      "hash": "10ad64a1fb548f53196886c7c05f768b40596a480762cca5ffe3fc777259a464",
+      "result": {
+        "kind": "ok",
+        "value": null
+      }
+    },
+    {
+      "hash": "2955d0d7c74cf0fbac18d5cbe11a53a71fc25de30fbe04e2eebe46a61a47594b",
+      "result": {
+        "kind": "ok",
+        "value": null
+      }
+    },
+    {
+      "hash": "283c580e075a5e905dffbf7f7d97958e7b99f0bb9dc43684f16bc747101193c6",
+      "result": {
+        "kind": "ok",
+        "value": null
+      }
+    },
+    {
+      "hash": "c30b0f2817eed9bf506c68e58e054a3caf7894c47b290d1100efafcba2d6bb40",
+      "result": {
+        "kind": "ok",
+        "value": null
+      }
+    },
+    {
+      "hash": "a1a98b9240f77c9fd4cc953d641ca8897441db070d1bcf8701febe80cf76a4b0",
+      "result": {
+        "kind": "ok",
+        "value": null
+      }
+    },
+    {
+      "hash": "a1a98b9240f77c9fd4cc953d641ca8897441db070d1bcf8701febe80cf76a4b0",
+      "result": {
+        "kind": "ok",
+        "value": null
+      }
+    },
+    {
+      "hash": "1eb174ef16c30c5082b0480e2c97f72edd81efe179743b9c2261d9213c9f9690",
+      "result": {
+        "kind": "ok",
+        "value": null
+      }
+    },
+    {
+      "hash": "634d2af9513a36402390c935647e4a0c67ab9337bd138989b8e9c511d989f0e1",
+      "result": {
+        "kind": "ok",
+        "value": null
+      }
+    },
+    {
+      "hash": "634d2af9513a36402390c935647e4a0c67ab9337bd138989b8e9c511d989f0e1",
+      "result": {
+        "kind": "ok",
+        "value": null
+      }
+    },
+    {
+      "hash": "ef211a19f464838a6ec962bd235c1f21488649887dfe50fa5888e45d83a646ce",
+      "result": {
+        "kind": "ok",
+        "value": null
+      }
+    },
+    {
+      "hash": "c6dbf7e5ed834fa9f278c1984515ea45e79ad3d0448c2e4537b630135dd64d6f",
+      "result": {
+        "kind": "ok",
+        "value": null
+      }
+    },
+    {
+      "hash": "e7a7fa31ee312bf929ac33dc837d15db8f3a6223382a470332c28b108f7cc3a3",
+      "result": {
+        "kind": "ok",
+        "value": null
+      }
+    },
+    {
+      "hash": "e7a7fa31ee312bf929ac33dc837d15db8f3a6223382a470332c28b108f7cc3a3",
+      "result": {
+        "kind": "ok",
+        "value": null
+      }
+    },
+    {
+      "hash": "cca5c42630e4f72dd41899331648972da6b5f0d020efe8e5cc6ac3127181c64b",
+      "result": {
+        "kind": "ok",
+        "value": null
+      }
+    },
+    {
+      "hash": "c42ba24027ed3fc79f7b0b60efce4a3c5ea89bf1525dcd044ba6d2cd3ee443b1",
+      "result": {
+        "kind": "ok",
+        "value": null
+      }
+    },
+    {
+      "hash": "a21fca622da174df59a88b06504c27fe22ac887d7b67a08d634cd5b9d0b6f309",
+      "result": {
+        "kind": "ok",
+        "value": null
+      }
+    },
+    {
+      "hash": "07e57427818b1239dfe0c3b856aa85b23b43c590ff6bf553da630bcea38a9846",
+      "result": {
+        "kind": "ok",
+        "value": null
+      }
+    },
+    {
+      "hash": "37633f95aed08f63ec19e805b1b950a63bce5876952e2020d887ec08b45d55e5",
+      "result": {
+        "kind": "ok",
+        "value": null
+      }
+    },
+    {
+      "hash": "1c06ab9ee802eef6008e374c4447f8a3cbeef41dd132b0557ec998be3b65feb3",
+      "result": {
+        "kind": "ok",
+        "value": null
+      }
+    },
+    {
+      "hash": "5ed76925bc3e0581a023344f310ea1c426418a5b73c91e555b48b0c61a4364c4",
+      "result": {
+        "kind": "ok",
+        "value": null
+      }
+    },
+    {
+      "hash": "adbd2a0cf727e6054305c090dc2c6030972dd95929145077de844042ecc5cbc3",
+      "result": {
+        "kind": "ok",
+        "value": null
+      }
+    },
+    {
+      "hash": "e1c5ed04f0df92e3dff5f821d1d9e28d28f17efd43f8fc8fe6225c8150a73c06",
+      "result": {
+        "kind": "ok",
+        "value": null
+      }
+    },
+    {
+      "hash": "c7bf203c4f0a93b3809d4434a4aec76ac01d2bde5b8fcf7df6d6e01a85f22ee6",
+      "result": {
+        "kind": "ok",
+        "value": null
+      }
+    },
+    {
+      "hash": "8454d7a003b51a08e8341e654d304be25a37ca7cda563421eaa07028a6d294e5",
+      "result": {
+        "kind": "ok",
+        "value": null
+      }
+    },
+    {
+      "hash": "f5fb1ae73ee0a2920a03605e3ba263090e3d05a9ae854b2fd7bce57a5fdb0b3c",
+      "result": {
+        "kind": "ok",
+        "value": null
+      }
+    },
+    {
+      "hash": "dceeba29b13f036828114c5a3b46abdcd605be1e17dd87206d41dc11dbadd5f7",
+      "result": {
+        "kind": "ok",
+        "value": null
+      }
+    },
+    {
+      "hash": "43338f52d15c6987baaff02ae345f930ba22bf4b5ce6153b34c92bf5dc00065b",
+      "result": {
+        "kind": "ok",
+        "value": null
+      }
+    },
+    {
+      "hash": "158739babe4b30a85c87da45c22235de36ef332040484d8bd2267718a1e1d292",
+      "result": {
+        "kind": "ok",
+        "value": null
+      }
+    },
+    {
+      "hash": "10af15ab19b310a59fd51b8b8a0a945445a8d16f261f294a6b60e91b4824cea8",
+      "result": {
+        "kind": "ok",
+        "value": null
+      }
+    },
+    {
+      "hash": "1528a9c9cc182679202fdac7354105c19bde58a89ebd57f56ec4b8e8a13db491",
+      "result": {
+        "kind": "ok",
+        "value": null
+      }
+    },
+    {
+      "hash": "64e1a0301056b778a83a003c1f8fb21c8f1be8836be71f8ea58364058b6ea2b4",
+      "result": {
+        "kind": "ok",
+        "value": null
+      }
+    },
+    {
+      "hash": "533d0f26811a73e52df685d9bb70ff404fec0361e2276a5715ff0ed157f8243f",
+      "result": {
+        "kind": "ok",
+        "value": null
+      }
+    },
+    {
+      "hash": "8ca432c2399cc728d72557e8454d90219076b99cbb75338ad187cbb26b23d03a",
+      "result": {
+        "kind": "ok",
+        "value": null
+      }
+    },
+    {
+      "hash": "8ca432c2399cc728d72557e8454d90219076b99cbb75338ad187cbb26b23d03a",
+      "result": {
+        "kind": "ok",
+        "value": null
+      }
+    },
+    {
+      "hash": "30314a396b7ec8cda6cf0b19c5f5a24d7dd1d2fc82b8fa0a2765fd351c069e5d",
+      "result": {
+        "kind": "ok",
+        "value": null
+      }
+    }
+  ],
+  "operations": [
+    {
+      "args": [],
+      "kind": "new_sequence"
+    },
+    {
+      "args": [],
+      "kind": "new_sequence"
+    },
+    {
+      "args": [
+        0
+      ],
+      "kind": "free"
+    },
+    {
+      "args": [
+        1
+      ],
+      "kind": "append_token"
+    },
+    {
+      "args": [
+        1
+      ],
+      "kind": "free"
+    },
+    {
+      "args": [],
+      "kind": "new_sequence"
+    },
+    {
+      "args": [
+        2
+      ],
+      "kind": "fork"
+    },
+    {
+      "args": [],
+      "kind": "new_sequence"
+    },
+    {
+      "args": [],
+      "kind": "new_sequence"
+    },
+    {
+      "args": [
+        5
+      ],
+      "kind": "free"
+    },
+    {
+      "args": [
+        2
+      ],
+      "kind": "append_token"
+    },
+    {
+      "args": [
+        3
+      ],
+      "kind": "fork"
+    },
+    {
+      "args": [
+        3
+      ],
+      "kind": "fork"
+    },
+    {
+      "args": [
+        2
+      ],
+      "kind": "append_token"
+    },
+    {
+      "args": [
+        2,
+        0
+      ],
+      "kind": "translate"
+    },
+    {
+      "args": [],
+      "kind": "new_sequence"
+    },
+    {
+      "args": [
+        6
+      ],
+      "kind": "append_token"
+    },
+    {
+      "args": [
+        6
+      ],
+      "kind": "fork"
+    },
+    {
+      "args": [
+        7
+      ],
+      "kind": "fork"
+    },
+    {
+      "args": [
+        10
+      ],
+      "kind": "append_token"
+    },
+    {
+      "args": [
+        6,
+        0
+      ],
+      "kind": "translate"
+    },
+    {
+      "args": [
+        6
+      ],
+      "kind": "append_token"
+    },
+    {
+      "args": [
+        7
+      ],
+      "kind": "free"
+    },
+    {
+      "args": [
+        6,
+        0
+      ],
+      "kind": "translate"
+    },
+    {
+      "args": [
+        9
+      ],
+      "kind": "append_token"
+    },
+    {
+      "args": [
+        2
+      ],
+      "kind": "free"
+    },
+    {
+      "args": [
+        10
+      ],
+      "kind": "fork"
+    },
+    {
+      "args": [
+        9,
+        1
+      ],
+      "kind": "translate"
+    },
+    {
+      "args": [
+        10
+      ],
+      "kind": "append_token"
+    },
+    {
+      "args": [
+        6
+      ],
+      "kind": "append_token"
+    },
+    {
+      "args": [
+        8
+      ],
+      "kind": "append_token"
+    },
+    {
+      "args": [
+        9
+      ],
+      "kind": "free"
+    },
+    {
+      "args": [
+        3
+      ],
+      "kind": "append_token"
+    },
+    {
+      "args": [
+        11
+      ],
+      "kind": "append_token"
+    },
+    {
+      "args": [
+        8
+      ],
+      "kind": "free"
+    },
+    {
+      "args": [
+        6
+      ],
+      "kind": "fork"
+    },
+    {
+      "args": [
+        12
+      ],
+      "kind": "append_token"
+    },
+    {
+      "args": [
+        12
+      ],
+      "kind": "free"
+    },
+    {
+      "args": [
+        10
+      ],
+      "kind": "append_token"
+    },
+    {
+      "args": [
+        3
+      ],
+      "kind": "fork"
+    },
+    {
+      "args": [
+        11
+      ],
+      "kind": "free"
+    },
+    {
+      "args": [
+        6
+      ],
+      "kind": "free"
+    },
+    {
+      "args": [
+        3
+      ],
+      "kind": "append_token"
+    },
+    {
+      "args": [
+        10
+      ],
+      "kind": "append_token"
+    },
+    {
+      "args": [
+        13
+      ],
+      "kind": "fork"
+    },
+    {
+      "args": [
+        4
+      ],
+      "kind": "append_token"
+    },
+    {
+      "args": [
+        3
+      ],
+      "kind": "append_token"
+    },
+    {
+      "args": [
+        14
+      ],
+      "kind": "free"
+    },
+    {
+      "args": [
+        4,
+        0
+      ],
+      "kind": "translate"
+    },
+    {
+      "args": [
+        10
+      ],
+      "kind": "append_token"
+    }
+  ],
+  "params": {
+    "block_size": 4,
+    "max_seq_len": 16,
+    "num_blocks": 8,
+    "num_ops": 50,
+    "seed": 1
+  },
+  "version": 1
+}

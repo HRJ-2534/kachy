@@ -1,0 +1,17 @@
+{
+  "source": "https://huggingface.co/datasets/zai-org/LongBench/resolve/main/data.zip",
+  "member": "data/qasper.jsonl",
+  "selection": "first 8 records in official file order, before evaluation",
+  "archive_sha256": "cb45b11a4133c6bc1d6a44b0f8e701335ff1e543195db1103472e575857f7f64",
+  "subset_sha256": "692a255bf61d61d72559599910031f9a06da00a7d4c90885ce0f0ab35ba8a121",
+  "ids": [
+    "3ac3eef636db11635a21a61804cb28e92c546a5686dd1e12",
+    "db6c4d611b78c840972b57ee0b245003566b982feaff1084",
+    "e419f2bff9d2ab7c3b60b3250caccd2d9ae1285ec3e8e818",
+    "9fb085a1f47673d1907f2378c90843b4b6e8622a14fe1fa9",
+    "14e88916523197e066dbb743339685621db47c4beb503abb",
+    "c109a25d23a8c5c95af8697ef1ac51cd3bee93c67521af6d",
+    "072d3de1a7122730a13a31db3eede4113af2d920814f0aaa",
+    "8fa5af6a36dd0b6b73900b2ec6f6e43a652a3e7d2b827a58"
+  ]
+}

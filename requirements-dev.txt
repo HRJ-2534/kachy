@@ -1,0 +1,2 @@
+-r requirements-hf.txt
+pytest>=8,<9
